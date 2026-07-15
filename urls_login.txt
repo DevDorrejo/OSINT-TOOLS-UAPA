@@ -1,0 +1,3 @@
+# Solo páginas de acceso públicas. El script NO escribe credenciales ni envía formularios.
+https://ofv.dgii.gov.do/
+https://dgii.gov.do/ofv/login.aspx

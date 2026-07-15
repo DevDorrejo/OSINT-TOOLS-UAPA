@@ -1,0 +1,2 @@
+# Pega aquí, una por línea, URLs directas de PDF publicadas en dgii.gov.do.
+# Revisa primero pdfs_encontrados.txt y selecciona pocos documentos relevantes.

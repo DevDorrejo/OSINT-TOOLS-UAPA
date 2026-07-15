@@ -1,0 +1,11 @@
+{
+  "domain": "dgii.gov.do",
+  "organization": "Dirección General de Impuestos Internos (DGII)",
+  "max_subdomains_to_resolve": 100,
+  "request_delay_seconds": 2,
+  "timeout_seconds": 30,
+  "max_download_mb": 30,
+  "ct_connect_timeout_seconds": 10,
+  "ct_read_timeout_seconds": 90,
+  "ct_retries": 3
+}

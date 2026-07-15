@@ -1,0 +1,6 @@
+# Una URL pública oficial por línea. No agregues paneles privados ni rutas no autorizadas.
+https://www.dgii.gov.do/
+https://dgii.gov.do/transparencia/Paginas/default.aspx
+https://dgii.gov.do/contacto/Paginas/default.aspx
+https://dgii.gov.do/cicloContribuyente/accesoOFV/Paginas/default.aspx
+https://ofv.dgii.gov.do/
